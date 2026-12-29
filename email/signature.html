@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Email signature | Tidal Tech Solutions</title>
+<style>body{font-family:Arial,sans-serif;background:#f3f3f3;margin:0;padding:30px;color:#222}.box{background:#fff;max-width:620px;margin:0 auto;padding:28px;border-radius:12px}.help{font-size:14px;color:#555;line-height:1.5}.help b{color:#111}button{font-size:15px;font-weight:bold;padding:10px 16px;border:0;border-radius:8px;background:#111;color:#fff;cursor:pointer}#ok{color:#1a7f37;font-weight:bold;margin-left:10px}</style></head>
+<body><div class="box">
+<p class="help"><b>How to use:</b> click <b>Copy signature</b>, then in Gmail go to Settings → General → Signature → Create new → paste (Ctrl+V) → scroll down and click <b>Save Changes</b>.</p>
+<p><button onclick="cp()">Copy signature</button><span id="ok"></span></p>
+<hr style="border:0;border-top:1px solid #eee;margin:20px 0">
+<div id="sig">
+<table cellpadding="0" cellspacing="0" border="0" style="font-family:Arial,Helvetica,sans-serif;color:#1a1a1a;font-size:13px;line-height:1.45">
+<tr>
+<td style="vertical-align:top;padding-right:16px"><a href="https://tidaltech.co.za/"><img src="https://tidaltech.co.za/email/tidaltech-emblem.png" width="80" height="80" alt="Tidal Tech Solutions" style="display:block;border:0;border-radius:40px"></a></td>
+<td style="vertical-align:top;border-left:3px solid #F28C28;padding-left:16px">
+<div style="font-size:16px;font-weight:bold;color:#111">Melissa Nell</div>
+<div style="font-size:13px;color:#F28C28;font-weight:bold;margin-bottom:6px">Director | Tidal Tech Solutions</div>
+<div style="color:#444">Custom software, web apps &amp; websites · Durban, KZN</div>
+<div style="margin-top:6px"><span style="color:#1FA3C4;font-weight:bold">T</span>&nbsp; <a href="tel:+27815189577" style="color:#1a1a1a;text-decoration:none">081 518 9577</a></div>
+<div><span style="color:#1FA3C4;font-weight:bold">E</span>&nbsp; <a href="mailto:melissa@tidaltech.co.za" style="color:#1a1a1a;text-decoration:none">melissa@tidaltech.co.za</a></div>
+<div><span style="color:#1FA3C4;font-weight:bold">W</span>&nbsp; <a href="https://tidaltech.co.za/" style="color:#1a1a1a;text-decoration:none">tidaltech.co.za</a></div>
+<div style="margin-top:8px;font-size:12px;color:#666">Our products: <a href="https://tidaltech.co.za/appointly" style="color:#5B5BF7;font-weight:bold;text-decoration:none">Appointly</a> · <a href="https://tidaltech.co.za/office-buddy" style="color:#1E7FE0;font-weight:bold;text-decoration:none">Office Buddy</a></div>
+</td></tr></table>
+</div>
+</div>
+<script>
+function cp(){var r=document.createRange();r.selectNode(document.getElementById('sig'));var s=window.getSelection();s.removeAllRanges();s.addRange(r);try{document.execCommand('copy');document.getElementById('ok').textContent='Copied! Now paste it into Gmail.';}catch(e){document.getElementById('ok').textContent='Press Ctrl+C to copy.';}}
+</script>
+</body></html>
