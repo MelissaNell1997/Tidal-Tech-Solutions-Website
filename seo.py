@@ -11,7 +11,6 @@ ORG = {
   "address": {"@type": "PostalAddress", "addressLocality": "Durban", "addressRegion": "KwaZulu-Natal", "addressCountry": "ZA"},
   "areaServed": {"@type": "Country", "name": "South Africa"},
   "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "16:00"}],
-  "sameAs": ["https://www.facebook.com/TidalTechSolutionsSA"],
   "knowsAbout": ["Software development", "Web app development", "Website design", "Online booking systems", "Job card software", "Invoicing software"],
 }
 def app(name, path, desc, cat):
