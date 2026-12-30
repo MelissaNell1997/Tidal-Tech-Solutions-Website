@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /email/
+Allow: /email/*.png
+
+Sitemap: https://tidaltech.co.za/sitemap.xml
